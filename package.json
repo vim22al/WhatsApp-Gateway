@@ -1,0 +1,24 @@
+{
+  "name": "perfex-whatsapp-gateway",
+  "version": "1.0.0",
+  "description": "Unofficial WhatsApp (Baileys / WhatsApp Web) gateway for the Perfex CRM WhatsApp Unofficial module. Holds the persistent socket, exposes a REST API to PHP, and forwards inbound messages/status to Perfex.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pino": "^8.21.0",
+    "qrcode": "^1.5.3"
+  },
+  "author": "PreTutorials",
+  "license": "MIT"
+}
